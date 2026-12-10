@@ -1,0 +1,297 @@
+BACKUP ~vphermit\backup~ 
+AUTHOR ~bp_c_c@hotmail.com~ 
+LANGUAGE ~Chinese(Simplified)~ ~chs~ ~vphermit\chs\setup.tra~ 
+
+
+BEGIN @001 // vphermit Kit 
+
+ADD_KIT ~vphermit~
+~vphermit            1           0           1          1          0          0          0          0~
+~vphermit 0 1 0 0 1 0 0 1 0 1 1 0 0 1 1 1 0 1 0 0 0 0 1 1 0 1 1 1 1 1 2 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+~vphermit            11         15         11         11         0          11 ~
+~vphermit            2          0          -2          0          2         2~
+~vphermit             0       0       0       0       0       0~
+~vphermit             0       0       0       0       0       0~
+~vphermit            0          1          1          0          1          1          0          1          1~
+~vphermit             0       0       1       0       0       0~
+~vphermit\noword\vp.2da~
+~K_T_H~
+~0X00004000 4~
+~vp~
+~*  *  *  BAG31  RING42  *  *  BOOT01  AMUL28  *  BELT10  *  *  *  *  *  *  *  *  *~
+SAY~血族隐者~
+SAY~血族隐者~
+SAY@002
+
+COPY ~vphermit\noword~ ~override~
+
+////////////////////特技///////////////////////////
+COPY ~vphermit\vphermit\spinv01.SPL~ ~override\spinv01.SPL~ 
+  SAY NAME1 @003
+  SAY NAME2 @003
+  SAY UNIDENTIFIED_DESC @003
+  SAY DESC @003
+
+COPY ~vphermit\vphermit\spinv02.SPL~ ~override\spinv02.SPL~ 
+  SAY NAME1 @004
+  SAY NAME2 @004
+  SAY UNIDENTIFIED_DESC @004
+  SAY DESC @004
+
+COPY ~vphermit\vphermit\spinv03.SPL~ ~override\spinv03.SPL~ 
+  SAY NAME1 @005
+  SAY NAME2 @005
+  SAY UNIDENTIFIED_DESC @005
+  SAY DESC @005
+
+COPY ~vphermit\vphermit\spinv04.SPL~ ~override\spinv04.SPL~ 
+  SAY NAME1 @006
+  SAY NAME2 @006
+  SAY UNIDENTIFIED_DESC @006
+  SAY DESC @006
+
+COPY ~vphermit\vphermit\vp04a.SPL~ ~override\vp04a.SPL~ 
+  SAY NAME1 @007
+  SAY NAME2 @007
+  SAY UNIDENTIFIED_DESC @007
+  SAY DESC @007
+
+COPY ~vphermit\vphermit\vp04b.SPL~ ~override\vp04b.SPL~ 
+  SAY NAME1 @008
+  SAY NAME2 @008
+  SAY UNIDENTIFIED_DESC @008
+  SAY DESC @008
+
+COPY ~vphermit\vphermit\vp04c.SPL~ ~override\vp04c.SPL~ 
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY UNIDENTIFIED_DESC @009
+  SAY DESC @009
+
+COPY ~vphermit\vphermit\spinv05.SPL~ ~override\spinv05.SPL~ 
+  SAY NAME1 @010
+  SAY NAME2 @010
+  SAY UNIDENTIFIED_DESC @011
+  SAY DESC @011
+
+COPY ~vphermit\vphermit\spinv06.SPL~ ~override\spinv06.SPL~ 
+  SAY NAME1 @012
+  SAY NAME2 @012
+  SAY UNIDENTIFIED_DESC @013
+  SAY DESC @013
+
+COPY ~vphermit\vphermit\spinv07.SPL~ ~override\spinv07.SPL~ 
+  SAY NAME1 @014
+  SAY NAME2 @014
+  SAY UNIDENTIFIED_DESC @015
+  SAY DESC @015
+
+COPY ~vphermit\vphermit\spinv08.SPL~ ~override\spinv08.SPL~ 
+  SAY NAME1 @016
+  SAY NAME2 @016
+  SAY UNIDENTIFIED_DESC @017
+  SAY DESC @017
+
+
+COPY ~vphermit\vphermit\spinv09.SPL~ ~override\spinv09.SPL~ 
+  SAY NAME1 @018
+  SAY NAME2 @018
+  SAY UNIDENTIFIED_DESC @019
+  SAY DESC @019
+
+
+COPY ~vphermit\vphermit\spinv10.SPL~ ~override\spinv10.SPL~ 
+  SAY NAME1 @020
+  SAY NAME2 @020
+  SAY UNIDENTIFIED_DESC @021
+  SAY DESC @021
+
+COPY ~vphermit\vphermit\spinv11.SPL~ ~override\spinv11.SPL~ 
+  SAY NAME1 @022
+  SAY NAME2 @022
+  SAY UNIDENTIFIED_DESC @023
+  SAY DESC @023
+
+COPY ~vphermit\vphermit\spinv12.SPL~ ~override\spinv12.SPL~ 
+  SAY NAME1 @024
+  SAY NAME2 @024
+  SAY UNIDENTIFIED_DESC @025
+  SAY DESC @025
+
+COPY ~vphermit\vphermit\spinv13.SPL~ ~override\spinv13.SPL~ 
+  SAY NAME1 @026
+  SAY NAME2 @026
+  SAY UNIDENTIFIED_DESC @027
+  SAY DESC @027
+
+COPY ~vphermit\vphermit\spinv14.SPL~ ~override\spinv14.SPL~ 
+  SAY NAME1 @028
+  SAY NAME2 @028
+  SAY UNIDENTIFIED_DESC @029
+  SAY DESC @029
+
+COPY ~vphermit\vphermit\spinv14a.SPL~ ~override\spinv14a.SPL~ 
+  SAY NAME1 @028
+  SAY NAME2 @028
+  SAY UNIDENTIFIED_DESC @029
+  SAY DESC @029
+
+COPY ~vphermit\vphermit\spinv15.SPL~ ~override\spinv15.SPL~ 
+  SAY NAME1 @030
+  SAY NAME2 @030
+  SAY UNIDENTIFIED_DESC @031
+  SAY DESC @031
+
+COPY ~vphermit\vphermit\spinv15a.SPL~ ~override\spinv15a.SPL~ 
+  SAY NAME1 @030
+  SAY NAME2 @030
+  SAY UNIDENTIFIED_DESC @031
+  SAY DESC @031
+
+COPY ~vphermit\vphermit\spiv15a.SPL~ ~override\spiv15a.SPL~ 
+  SAY NAME1 @003
+  SAY NAME2 @003
+  SAY UNIDENTIFIED_DESC @003
+  SAY DESC @003
+
+COPY ~vphermit\vphermit\spiv15b.SPL~ ~override\spiv15b.SPL~ 
+  SAY NAME1 @004
+  SAY NAME2 @004
+  SAY UNIDENTIFIED_DESC @004
+  SAY DESC @004
+
+COPY ~vphermit\vphermit\spinv16.SPL~ ~override\spinv16.SPL~ 
+  SAY NAME1 @032
+  SAY NAME2 @032
+  SAY UNIDENTIFIED_DESC @032
+  SAY DESC @032
+
+COPY ~vphermit\vphermit\vp16a.SPL~ ~override\vp16a.SPL~ 
+  SAY NAME1 @034
+  SAY NAME2 @034
+  SAY UNIDENTIFIED_DESC @034
+  SAY DESC @034
+
+COPY ~vphermit\vphermit\vp16b.SPL~ ~override\vp16b.SPL~ 
+  SAY NAME1 @035
+  SAY NAME2 @035
+  SAY UNIDENTIFIED_DESC @035
+  SAY DESC @035
+
+COPY ~vphermit\vphermit\vp16c.SPL~ ~override\vp16c.SPL~ 
+  SAY NAME1 @036
+  SAY NAME2 @036
+  SAY UNIDENTIFIED_DESC @036
+  SAY DESC @036
+
+COPY ~vphermit\vphermit\spinv17.SPL~ ~override\spinv17.SPL~ 
+  SAY NAME1 @037
+  SAY NAME2 @037
+  SAY UNIDENTIFIED_DESC @037
+  SAY DESC @037
+
+COPY ~vphermit\vphermit\spvtp00.SPL~ ~override\spvtp00.SPL~ 
+  SAY NAME1 @054
+  SAY NAME2 @054
+  SAY UNIDENTIFIED_DESC @055
+  SAY DESC @055
+
+
+////////////////////物品///////////////////////////
+
+COPY ~vphermit\vphermit\vfist1.itm~ ~override\vfist1.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+COPY ~vphermit\vphermit\vfist2.itm~ ~override\vfist2.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+
+COPY ~vphermit\vphermit\vfist3.itm~ ~override\vfist3.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+
+COPY ~vphermit\vphermit\vfist4.itm~ ~override\vfist4.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+
+COPY ~vphermit\vphermit\vfist5.itm~ ~override\vfist5.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+
+COPY ~vphermit\vphermit\vfist6.itm~ ~override\vfist6.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+COPY ~vphermit\vphermit\vfist7.itm~ ~override\vfist7.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+COPY ~vphermit\vphermit\vfist8.itm~ ~override\vfist8.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+
+COPY ~vphermit\vphermit\vfist9.itm~ ~override\vfist9.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+
+COPY ~vphermit\vphermit\vfist10.itm~ ~override\vfist10.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+COPY ~vphermit\vphermit\vfist11.itm~ ~override\vfist11.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+COPY ~vphermit\vphermit\vp15fist.itm~ ~override\vp15fist.itm~ 
+  SAY NAME2 @038
+  SAY DESC @038
+
+COPY ~vphermit\vphermit\vp14.itm~ ~override\vp14.itm~ 
+  SAY NAME2 @039
+  SAY DESC @039
+
+COPY ~vphermit\vphermit\vp04a1.itm~ ~override\vp04a1.itm~ 
+  SAY NAME2 @040
+  SAY DESC @041
+
+COPY ~vphermit\vphermit\vp04a2.itm~ ~override\vp04a2.itm~ 
+  SAY NAME2 @042
+  SAY DESC @043
+
+COPY ~vphermit\vphermit\vp04a3.itm~ ~override\vp04a3.itm~ 
+  SAY NAME2 @044
+  SAY DESC @045
+
+COPY ~vphermit\vphermit\vp04a4.itm~ ~override\vp04a4.itm~ 
+  SAY NAME2 @046
+  SAY DESC @047
+
+COPY ~vphermit\vphermit\vp09.cre~ ~override\vp09.cre~ 
+  SAY NAME2 @048
+  SAY DESC @048
+
+
+COPY ~vphermit\vphermit\vp15m.cre~ ~override\vp15m.cre~ 
+  SAY NAME2 @049
+  SAY DESC @049
+
+COPY ~vphermit\vphermit\vp15f.cre~ ~override\vp15f.cre~ 
+  SAY NAME2 @049
+  SAY DESC @049
+
+COPY ~vphermit\vphermit\vp14a.itm~ ~override\vp14a.itm~ 
+  SAY NAME2 @050
+  SAY DESC @051
+
+COPY ~vphermit\vphermit\vp15.itm~ ~override\vp15.itm~ 
+  SAY NAME2 @052
+  SAY DESC @053
+
+AT_INTERACTIVE_EXIT ~vphermit\readme.txt~
